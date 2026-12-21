@@ -1,7 +1,10 @@
 {
+  "allowScripts": {
+    "better-sqlite3": false
+  },
   "dependencies": {
-    "better-sqlite3": "^9.6.0",
-    "mssql": "^10.0.4",
+    "better-sqlite3": "^13.2.0",
+    "mssql": "^12.8.9",
     "xml-formatter": "^3.6.3"
   }
 }

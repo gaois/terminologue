@@ -8,7 +8,7 @@ if [ ! -f /app/data/terminologue.sqlite ]; then
 fi
 
 # Ensure persistent config exists
-if [ ! -f /app/website/siteconfig.json ]; then
+if [ ! -f /app/data/siteconfig.json ]; then
     echo "Initializing siteconfig from template"
     cp /app/templates/siteconfig.template.json /app/data/siteconfig.json
 fi

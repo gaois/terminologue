@@ -1,6 +1,9 @@
 {
+  "allowScripts": {
+    "better-sqlite3": false
+  },
   "dependencies": {
-    "better-sqlite3": "^9.6.0",
+    "better-sqlite3": "^13.2.0",
     "n-readlines": "^1.0.1",
     "xml-formatter": "^3.6.3"
   }

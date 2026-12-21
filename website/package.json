@@ -10,8 +10,11 @@
   "scripts": {
     "start": "node terminologue.js"
   },
+  "allowScripts": {
+    "sqlite3@6.0.1": true
+  },
   "dependencies": {
-    "@sendgrid/mail": "^7.7.0",
+    "@sendgrid/mail": "^8.1.6",
     "@xmldom/xmldom": "^0.9.8",
     "altcha-lib": "^2.5.0",
     "cookie-parser": "^1.4.7",
@@ -20,11 +23,11 @@
     "fs-extra": "^11.3.1",
     "js-levenshtein": "^1.1.6",
     "markdown": "^0.5.0",
-    "mssql": "^10.0.4",
+    "mssql": "^12.8.9",
     "multer": "^1.4.5-lts.2",
-    "nodemailer": "^6.10.1",
+    "nodemailer": "^10.6.10",
     "sha1": "^1.1.1",
-    "sqlite3": "^5.1.7",
+    "sqlite3": "^6.0.1",
     "xml-formatter": "^3.6.6"
   }
 }

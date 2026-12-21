@@ -1,4 +1,4 @@
-FROM node:20-slim
+FROM node:26-slim
 
 ENV NODE_ENV=production \
     PORT=80
@@ -14,7 +14,7 @@ COPY data ./data
 
 RUN mkdir /app/templates && \
     cp data/terminologue.template.sqlite /app/templates/ && \
-    cp website/siteconfig.template.json /app/templates/
+    cp data/siteconfig.template.json /app/templates/
 
 WORKDIR /app/website
 RUN npm install --omit=dev
